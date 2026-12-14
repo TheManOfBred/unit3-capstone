@@ -11,7 +11,7 @@ public class Pirate {
    //no arg constructor
    public Pirate() {
       pirateAge = 40;
-      pirateName = "The Revenge";
+      pirateName = "Pirate Placeholder";
       wearsHat = true;
       lootValue = 5000.0;
       numPirates++;
