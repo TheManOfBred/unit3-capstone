@@ -36,7 +36,9 @@ public class Pirate {
       this.pet = new Pet("Parrot", "Pepe");
       numPirates++;
    }
-   
+   public static int getNumPirates() {
+      return numPirates;
+   }
    //age methods
    public int getPirateAge() {
       return pirateAge;
