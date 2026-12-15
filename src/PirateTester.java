@@ -23,6 +23,10 @@ public class PirateTester {
       blackbeard.setLootValue(5000000.75);
       System.out.println(blackbeard.getLootValue());
       
+      //pet
+      blackbeard.setPet(ap);
+      System.out.println(blackbeard.getPet());
+      
       //toString
       System.out.println(blackbeard);
    }

@@ -71,6 +71,14 @@ public class Pirate {
       lootValue = loot;
    }
    
+   //pet methods
+   public Pet getPet() {
+      return pet;
+   }
+   public void setPet(Pet pet) {
+      this.pet = pet;
+   }
+   
    //toString
    public String toString() {
       String returnString;
